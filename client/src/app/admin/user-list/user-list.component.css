@@ -1,0 +1,11 @@
+.admin-user-list{
+    border: 2px solid black;
+
+}
+.user-details{
+    display: flex;
+    margin: 0 10px;
+}
+.user_field{
+    margin: 0 5px;
+}

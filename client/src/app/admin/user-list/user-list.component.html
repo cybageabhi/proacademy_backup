@@ -1,0 +1,9 @@
+<div class="admin-user-list" >
+    <div *ngFor="let user of userList" class="user-details">
+        <div class="user_field">{{user.name}}</div>
+        <div class="user_field">{{user.gender}}</div>
+        <div class="user_field">{{user.subType}}</div>
+        <div class="user_field">{{user.status}}</div>
+        <button (click)="Showuser(user)">+</button>
+    </div>
+</div>  

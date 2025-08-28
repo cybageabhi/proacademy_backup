@@ -1,0 +1,14 @@
+<div class="btn">
+    <button (click)="showme('info')"> info</button>
+    <button (click)="showme('service')">services</button>
+    <button (click)="showme('privacy')">privacy</button>
+    <button (click)="showme('user_aggrement')">user_aggrement</button>
+</div>
+
+<div [ngSwitch]="tab">
+<div *ngSwitchDefault>not the best day</div>
+<div *ngSwitchCase="'service'">fasfsf </div>
+<div *ngSwitchCase="'privacy'">should i t</div>
+<div *ngSwitchCase="'user_aggrement'">be focused man jai shree ram </div>
+
+</div> 

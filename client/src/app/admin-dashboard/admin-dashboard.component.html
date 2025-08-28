@@ -1,0 +1,4 @@
+<div *ngFor="let notification of notifications">
+    <p>{{ notification.message }} - {{ notification.date | date }}</p>
+  </div>
+  <button (click)="refreshnotification()">Refresh Notifications</button>
